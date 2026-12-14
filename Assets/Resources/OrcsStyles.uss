@@ -1,0 +1,95 @@
+.app { flex-grow: 1; background-color: rgb(16, 25, 24); color: rgb(236, 231, 207); font-size: 16px; }
+.page { flex-grow: 1; min-height: 0; }
+.header { height: 38px; flex-shrink: 0; flex-direction: row; align-items: center; justify-content: space-between; }
+.heading { font-size: 21px; -unity-font-style: bold; white-space: normal; margin-top: 6px; margin-bottom: 6px; }
+.title { font-size: 45px; -unity-font-style: bold; -unity-text-align: middle-center; color: rgb(210, 223, 132); margin-bottom: 18px; }
+.subtitle { font-size: 20px; }
+.save-notice { font-size: 13px; color: rgb(255, 185, 125); white-space: normal; flex-shrink: 0; }
+.save-notice-row { flex-direction: row; align-items: center; justify-content: space-between; flex-shrink: 0; }
+.last-turn { flex-grow: 1; flex-basis: 0; min-width: 0; font-size: 13px; white-space: normal; margin-left: 10px; }
+.history-scroll { flex-grow: 1; margin-top: 8px; margin-bottom: 8px; }
+.history-row { flex-direction: row; min-height: 118px; padding: 8px; margin-bottom: 6px; border-radius: 7px; background-color: rgb(28, 41, 37); }
+.history-card { width: 110px; height: 104px; flex-shrink: 0; flex-direction: row; margin-right: 12px; }
+.history-text { flex-grow: 1; flex-basis: 0; min-width: 0; justify-content: center; }
+.history-detail { font-size: 14px; white-space: normal; margin-top: 4px; }
+.center { flex-grow: 1; justify-content: center; align-items: center; }
+.row { flex-direction: row; align-items: center; justify-content: center; margin-top: 12px; margin-bottom: 12px; }
+Button { color: rgb(241, 232, 205); background-color: rgb(43, 62, 52); border-color: rgb(104, 125, 86); border-width: 1px; border-radius: 7px; -unity-font-style: bold; white-space: normal; }
+Button:hover { background-color: rgb(64, 84, 57); }
+Button:active { background-color: rgb(79, 104, 61); }
+Button:disabled { opacity: .38; }
+.button { width: 285px; min-height: 42px; font-size: 20px; margin: 5px; padding: 8px; }
+.small-button { min-width: 85px; height: 34px; font-size: 15px; padding-left: 12px; padding-right: 12px; margin: 2px; }
+.count-button { width: 68px; height: 55px; font-size: 28px; margin: 8px; }
+.chosen { border-color: rgb(230, 211, 123); border-width: 3px; }
+.footer { flex-direction: row; align-items: center; min-height: 38px; flex-shrink: 0; margin-top: 4px; }
+.volume { width: 340px; height: 42px; margin-top: 15px; margin-bottom: 15px; }
+.rules-scroll { flex-grow: 1; margin: 12px 45px; }
+.rules-text { white-space: normal; font-size: 20px; margin: 16px; }
+.opponent-hands { height: 74px; flex-direction: row; flex-shrink: 0; margin-bottom: 5px; }
+.opponent-hand { flex-grow: 1; flex-basis: 0; margin: 0 4px; padding: 4px 8px; border-left-width: 3px; background-color: rgb(28, 41, 37); border-radius: 6px; }
+.player-name { font-size: 14px; -unity-font-style: bold; }
+.tiny { font-size: 11px; white-space: normal; }
+.mini-hand { flex-direction: row; height: 28px; margin-top: 3px; }
+.mini-card { width: 21px; height: 24px; flex-shrink: 0; border-width: 1px; border-color: rgb(102, 124, 90); border-radius: 3px; background-color: rgb(38, 54, 41); flex-direction: row; align-items: flex-end; padding: 2px; margin-right: 3px; }
+.trait-mark { flex-grow: 1; flex-basis: 0; height: 4px; margin-right: 1px; background-color: rgb(56, 71, 58); }
+.trait-present { height: 13px; background-color: rgb(228, 216, 162); }
+.play-area { flex-grow: 1; flex-basis: 0; min-height: 0; flex-direction: row; }
+.territories { flex-grow: 1; flex-basis: 0; flex-direction: row; flex-wrap: wrap; justify-content: space-between; align-content: stretch; }
+.territory { height: 49%; margin-bottom: 3px; border-radius: 6px; border-width: 1px; border-color: rgb(84, 107, 89); background-color: rgb(31, 46, 40); padding: 5px; }
+.tile-title { font-size: 12px; -unity-font-style: bold; margin-bottom: 3px; color: rgb(223, 214, 166); }
+.formation-mini { flex-grow: 1; flex-basis: 0; min-height: 18px; flex-direction: row; align-items: center; }
+.player-badge { width: 17px; font-size: 13px; -unity-font-style: bold; }
+.placed-mini { flex-grow: 1; flex-basis: 0; flex-direction: row; align-items: center; }
+.placed-mini .mini-card { width: 15px; height: 18px; padding: 1px; margin-right: 2px; }
+.placed-mini .trait-present { height: 9px; }
+.empty-slot { width: 17px; color: rgb(112, 130, 116); }
+.combo-table-mini { flex-direction: row; width: 125px; flex-shrink: 0; }
+.combo-cell { flex-grow: 1; flex-basis: 0; align-items: center; justify-content: center; border-right-width: 1px; border-right-color: rgb(64, 80, 69); }
+.trait-icon { width: 25px; height: 25px; flex-shrink: 0; }
+.combo-table-mini .trait-icon { width: 13px; height: 13px; }
+.combo-value { font-size: 12px; -unity-font-style: bold; }
+.combo-table-mini .combo-value { font-size: 8px; }
+.disabled-trait { background-color: rgb(119, 45, 43); }
+.closed { background-color: rgb(31, 35, 35); border-color: rgb(125, 119, 88); }
+.legal-target { border-color: rgb(203, 221, 133); border-width: 2px; }
+.last-played { border-color: rgb(219, 190, 110); }
+.active-hand { height: 112px; flex-shrink: 0; flex-direction: row; margin-top: 5px; align-items: stretch; justify-content: center; }
+.hand-name { width: 85px; justify-content: center; padding: 6px; border-left-width: 3px; margin-right: 8px; }
+.card { flex-grow: 1; flex-basis: 0; min-width: 0; border-radius: 7px; border-width: 2px; border-color: rgb(104, 133, 82); background-color: rgb(35, 51, 40); margin: 3px; padding: 6px; }
+.card-title { font-size: 12px; -unity-font-style: bold; color: rgb(222, 219, 174); }
+.card-body { flex-grow: 1; flex-direction: row; min-height: 0; }
+.orc-art { flex-grow: 1; flex-basis: 0; min-width: 25px; }
+.card-traits { flex-shrink: 0; justify-content: center; }
+.trait-row { flex-direction: row; align-items: center; }
+.card-traits .trait-icon { width: 24px; height: 24px; }
+.compact-card { padding: 4px; max-width: 135px; }
+.compact-card .card-title { font-size: 9px; }
+.compact-card .card-traits .trait-icon { width: 13px; height: 13px; }
+.flip-button { min-height: 23px; font-size: 10px; margin: 0; padding: 1px 3px; border-color: rgb(186, 147, 218); }
+.twins { border-color: rgb(186, 147, 218); }
+.weapon { border-color: rgb(219, 138, 101); background-color: rgb(75, 46, 35); }
+.playable-card:hover { border-color: rgb(232, 217, 151); }
+.selected-card { width: 180px; flex-shrink: 0; padding: 4px; margin-right: 8px; }
+.selected-card .heading { font-size: 18px; }
+.selected-card .card { max-height: 300px; }
+.detail-body { flex-grow: 1; flex-basis: 0; min-height: 0; flex-direction: row; align-items: stretch; }
+.arrow-button { width: 38px; font-size: 36px; border-width: 0; background-color: rgba(0, 0, 0, 0); margin: 0; padding: 0; }
+.large-hand { flex-grow: 1; flex-direction: row; align-items: stretch; padding-top: 25px; padding-bottom: 25px; }
+.large-hand .card-traits .tiny { display: none; }
+.territory-detail { flex-grow: 1; }
+.detail-formation { flex-direction: row; align-items: stretch; min-height: 95px; padding: 4px; border-bottom-color: rgb(73, 88, 76); border-bottom-width: 1px; }
+.detail-player { width: 80px; font-size: 14px; -unity-font-style: bold; white-space: normal; -unity-text-align: middle-left; }
+.spent-cards { flex-grow: 1; flex-basis: 0; flex-direction: row; }
+.spent-cards .compact-card { height: 86px; }
+.empty-card { flex-grow: 1; flex-basis: 0; margin: 3px; border-width: 1px; border-color: rgb(71, 88, 75); -unity-text-align: middle-center; }
+.combo-table { width: 260px; flex-shrink: 0; flex-direction: row; margin: 3px 5px; }
+.combo-table .tiny { font-size: 10px; }
+.waiting { opacity: .5; }
+.waiting-message { font-size: 15px; color: rgb(189, 191, 186); white-space: normal; margin-left: 12px; }
+.result-score { font-size: 23px; margin: 5px; }
+.overlay { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-color: rgba(5, 12, 10, .92); align-items: center; justify-content: center; }
+.dialog { width: 620px; max-width: 90%; max-height: 95%; border-width: 2px; border-color: rgb(166, 171, 111); border-radius: 10px; background-color: rgb(31, 44, 35); padding: 18px; align-items: center; }
+.dialog-text { font-size: 20px; white-space: normal; margin: 8px 0 18px; }
+.dialog .button { width: 95%; }
+.drag-ghost { position: absolute; width: 65px; height: 48px; border-radius: 5px; border-width: 2px; border-color: rgb(235, 218, 152); background-color: rgb(64, 90, 55); -unity-text-align: middle-center; }

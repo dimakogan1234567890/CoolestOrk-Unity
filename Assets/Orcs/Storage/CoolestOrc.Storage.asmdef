@@ -1,0 +1,7 @@
+{
+  "name": "CoolestOrc.Storage",
+  "rootNamespace": "CoolestOrc.Storage",
+  "references": ["CoolestOrc.Core"],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

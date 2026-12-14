@@ -1,0 +1,7 @@
+{
+  "name": "CoolestOrc.Core",
+  "rootNamespace": "CoolestOrc.Core",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": true
+}

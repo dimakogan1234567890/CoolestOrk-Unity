@@ -1,0 +1,7 @@
+{
+  "name": "CoolestOrc.Editor",
+  "rootNamespace": "CoolestOrc.Editor",
+  "references": ["CoolestOrc.Core", "CoolestOrc.Presentation"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
